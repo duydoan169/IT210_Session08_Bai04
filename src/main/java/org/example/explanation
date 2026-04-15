@@ -1,0 +1,13 @@
+1. Xác định I/O
+Input: RegisterRequestDto gồm username, password, confirmPassword.
+
+Output: * Hợp lệ: Cho phép đăng ký tài khoản.
+
+Không hợp lệ: Trả về thông báo "Mật khẩu xác nhận không khớp" (HTTP 400).
+
+2. Hai giải pháp kỹ thuật
+Giải pháp 1: Kiểm tra thủ công
+Dùng if-else ngay trong Controller hoặc Service.
+
+Giải pháp 2: Custom Class-Level Annotation
+Tạo một Annotation (ví dụ @PasswordMatches) đặt ở cấp độ Class của DTO thay vì đặt ở từng field.
